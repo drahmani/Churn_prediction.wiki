@@ -53,7 +53,7 @@ _**Overview of model code**_
 
 	DNN (+reg) C =[1163 163][186 248] => Not that different from the unbalanced data set! 	Not a good result we will miss ~2/5 of the churners.
 
-8.** Kernel model estimates.**
+8.**Kernel model estimates**
 	Given that initial analysis showing that neither the linear nor the deep neural network show	significantly different results lets try a model which places a medium level of 	assumptions on the data (a linear model places the maximum number of assumptions, the 	DNN places none).  A kernel model still assumes linearity but in a higher dimensional space.
 
 	Note: code for kernel estimator is in churn_2.ipynb
@@ -63,7 +63,7 @@ _**Overview of model code**_
 	C = [915 412][74 360]
 	This is a much better result – we identify most of the churners but only 400 non-churners 	would be called
 	
-9. _`**Results summary**`_
+9. **Results summary**
 	Below we show three graphs comparing the accuracy, F1 Score and specifically the number of false positives for class 1 (churners) as this is the only class we care about. The aim is to achieve a high true positive for class 1 balanced against the desire to have a low false positive.
 
 Based on the assumption that we will be using the classifier to make customer calls the DNN without regularisation or balancing appears to give the best trade-off in the models tested. The kernel model gives a slightly better identification of the true positives but with a corresponding increase in false positives. With more investigation the DNN could be tuned appropriately with regularisation and balancing to obtain a better result (the models attempted probably had a regularisation parameter set too high).
