@@ -1,4 +1,4 @@
-```_**Overview of model code.**_```
+_**Overview of model code**_
 
 1.** Data loading and preprocessing**
 		filled in NaN’s
